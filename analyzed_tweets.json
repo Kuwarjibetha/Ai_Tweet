@@ -1,0 +1,875 @@
+[
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "retweet",
+        "sentiment_score": 0.95,
+        "topic": "AI Image Editing Models",
+        "reason_for_engagement": "The tweet highlights the impressive performance of nano-banana (Gemini-2.5-flash-image) in image editing, achieving the #1 rank with a significant Elo score lead and driving millions of votes.",
+        "engagement_score": 0.81,
+        "keywords": [
+            "Gemini-2.5-flash-image",
+            "nano-banana",
+            "AI",
+            "Image Editing",
+            "Elo score",
+            "performance"
+        ],
+        "target_audience": "AI enthusiasts, researchers, and developers",
+        "tweet": "RT @infwinston: nano-banana (Gemini-2.5-flash-image) is unreal.\n\n- #1 in Image Edit with massive 170 Elo score lead\n- Drove 5M+ votes in 2…"
+    },
+    {
+        "sentiment_type": "neutral",
+        "engagement_type": "like",
+        "sentiment_score": 0.1,
+        "topic": "news link",
+        "reason_for_engagement": "The tweet simply shares a link without additional context, making it neutral in sentiment and the engagement is likely driven by the content of the linked article.",
+        "engagement_score": 0.7,
+        "keywords": [
+            "news",
+            "link",
+            "article",
+            "information"
+        ],
+        "target_audience": "general audience",
+        "tweet": "More here: https://t.co/tJO4nAQEgL"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "like",
+        "sentiment_score": 0.85,
+        "topic": "Google Translate AI Update",
+        "reason_for_engagement": "The tweet announces a significant upgrade to Google Translate with AI-powered live translation and language practice features, which is generally well-received by users interested in technology and language learning.",
+        "engagement_score": 0.72,
+        "keywords": [
+            "Google Translate",
+            "AI",
+            "live translation",
+            "language learning",
+            "app update",
+            "iOS",
+            "Android"
+        ],
+        "target_audience": "Users interested in technology, language learners, frequent travelers, and users of Google products.",
+        "tweet": "Every month, people use Google to translate around 1 trillion words. Today, we’re introducing a new AI-powered live translation experience in the Google Translate app, plus a new beta feature to help you practice new languages. Rolling out now on iOS + Android. https://t.co/0DvKYqbSTV"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "like",
+        "sentiment_score": 0.85,
+        "topic": "AI Image Editing Model",
+        "reason_for_engagement": "The user is excited about the new image editing model rolling out in the Gemini app and highlights its performance and features.",
+        "engagement_score": 0.92,
+        "keywords": [
+            "AI",
+            "image editing",
+            "model",
+            "Geminiapp",
+            "lmarena",
+            "International Dog Day",
+            "dog"
+        ],
+        "target_audience": "Tech enthusiasts, AI researchers, Gemini app users, dog lovers",
+        "tweet": "Our image editing model is now rolling out in @Geminiapp - and yes, it’s 🍌🍌. Top of @lmarena’s image edit leaderboard, it’s especially good at maintaining likeness across different contexts. Check out a few of my dog Jeffree in honor of International Dog Day - though don’t let https://t.co/8Y45DawZBc"
+    },
+    {
+        "sentiment_type": "neutral",
+        "engagement_type": "like",
+        "sentiment_score": 0.1,
+        "topic": "emojis",
+        "reason_for_engagement": "The tweet is a collection of banana emojis, which likely garnered engagement due to its simplicity, potential for humor, or association with trends. Without further context, the sentiment is neutral.",
+        "engagement_score": 0.7,
+        "keywords": [
+            "banana",
+            "emoji",
+            "simple",
+            "trend"
+        ],
+        "target_audience": "general",
+        "tweet": "🍌🍌🍌"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "retweet",
+        "sentiment_score": 0.8,
+        "topic": "Gemini Pro AI model",
+        "reason_for_engagement": "The tweet highlights a significant capability of Gemini Pro, which is its ability to process a large volume of text.",
+        "engagement_score": 0.9,
+        "keywords": [
+            "Gemini Pro",
+            "AI",
+            "large language model",
+            "text processing",
+            "document analysis"
+        ],
+        "target_audience": "AI enthusiasts, developers, researchers, and users interested in AI capabilities.",
+        "tweet": "RT @AiBreakfast: Gemini Pro doesn't get enough credit for being able to upload 1500+ pages of text to reference (several textbooks in PDF f…"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "retweet",
+        "sentiment_score": 0.87,
+        "topic": "App promotion",
+        "reason_for_engagement": "The user is sharing a promotional tweet from another user about a free weekend offer for an app, indicating they find the offer valuable or interesting enough to share.",
+        "engagement_score": 0.75,
+        "keywords": [
+            "GeminiApp",
+            "Free Weekend",
+            "Veo limits",
+            "promotion",
+            "app"
+        ],
+        "target_audience": "App users, tech enthusiasts",
+        "tweet": "RT @joshwoodward: @GeminiApp Free Weekend expands!\n\nA lot of you asked us to double the Veo limits for the next ~24 hours, let's do it\n\nFre…"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "like",
+        "sentiment_score": 0.8,
+        "topic": "Software promotion",
+        "reason_for_engagement": "The tweet is promoting a free weekend trial of Veo 3, encouraging users to create content. This is likely to generate positive interest and engagement.",
+        "engagement_score": 0.9,
+        "keywords": [
+            "Veo 3",
+            "free weekend",
+            "creativity",
+            "software",
+            "promotion"
+        ],
+        "target_audience": "Content creators, filmmakers, photographers, anyone interested in video editing software.",
+        "tweet": "Veo 3 is now free for the weekend for everyone to try  - can’t wait to see what you’ll create! 🎬 https://t.co/vF1lnGMklk"
+    },
+    {
+        "sentiment_type": "neutral",
+        "engagement_type": "retweet",
+        "sentiment_score": 0.1,
+        "topic": "AI efficiency",
+        "reason_for_engagement": "The tweet discusses a technical paper on AI efficiency, which is a relevant topic for the tech community.",
+        "engagement_score": 0.839,
+        "keywords": [
+            "AI",
+            "efficiency",
+            "Google",
+            "technical paper",
+            "methodology"
+        ],
+        "target_audience": "AI researchers, software engineers, tech enthusiasts",
+        "tweet": "RT @JeffDean: AI efficiency is important. Today, Google is sharing a technical paper detailing our comprehensive methodology for measuring…"
+    },
+    {
+        "sentiment_type": "neutral",
+        "engagement_type": "like",
+        "sentiment_score": 0.1,
+        "topic": "url sharing",
+        "reason_for_engagement": "The tweet solely consists of a URL, indicating a primary purpose of sharing information or directing traffic. The engagement metrics suggest a moderate level of interest in the shared content.",
+        "engagement_score": 0.00434,
+        "keywords": [
+            "link",
+            "details",
+            "information",
+            "sharing"
+        ],
+        "target_audience": "general audience",
+        "tweet": "More details here: https://t.co/Bzxyq01GKT"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "like",
+        "sentiment_score": 0.95,
+        "topic": "AI and Government Technology",
+        "reason_for_engagement": "Positive reception of a new AI platform for government employees.",
+        "engagement_score": 0.88,
+        "keywords": [
+            "Gemini for Government",
+            "Google Workspace",
+            "USGSA",
+            "AI platform",
+            "federal employees",
+            "NotebookLM",
+            "Veo"
+        ],
+        "target_audience": "Federal employees, Government IT professionals, AI enthusiasts",
+        "tweet": "Building on our @GoogleWorkspace offer for federal employees, we’re proud to partner with the @USGSA to launch Gemini for Government. More than a model, it’s our complete AI platform with our latest AI tools, including NotebookLM and Veo, powered by our latest models and our"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "like",
+        "sentiment_score": 0.95,
+        "topic": "Google Pixel AI features",
+        "reason_for_engagement": "The tweet highlights Google's commitment to AI innovation and the continuous release of new Pixel devices and features, aiming to make AI helpful to users.",
+        "engagement_score": 0.92,
+        "keywords": [
+            "Google",
+            "Pixel",
+            "AI",
+            "helpful",
+            "new devices",
+            "new products",
+            "new features"
+        ],
+        "target_audience": "Tech enthusiasts, AI users, Google product followers",
+        "tweet": "Made by Google and the 10th (!) generation Pixel just capped off a summer of shipping for teams at Google. Week after week - new models, new products and features, and now, new devices, all with the goal of making AI truly helpful to you, wherever you need it. We’re not slowing https://t.co/4ULK2k7ceE"
+    },
+    {
+        "sentiment_type": "neutral",
+        "engagement_type": "retweet",
+        "sentiment_score": 0.1,
+        "topic": "Google Pixel 10 launch",
+        "engagement_score": 0.95,
+        "keywords": [
+            "Google",
+            "Pixel 10",
+            "Tensor G5",
+            "Gemini Nano"
+        ],
+        "target_audience": "tech enthusiasts, smartphone users",
+        "tweet": "RT @Google: Meet Pixel 10, Pixel 10 Pro and Pixel 10 Pro XL. Powered by our new Google Tensor G5 chip and our latest Gemini Nano model, the…"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "like",
+        "sentiment_score": 0.8,
+        "topic": "Sports/Technology",
+        "reason_for_engagement": "The user is creating excitement around a potential all-star lineup, which garners positive attention from fans of sports and technology.",
+        "engagement_score": 0.6,
+        "keywords": [
+            "MKBHD",
+            "Stephen Curry",
+            "all-star lineup",
+            "tech",
+            "basketball"
+        ],
+        "target_audience": "Fans of MKBHD, Stephen Curry, basketball, and technology",
+        "tweet": "@MKBHD @rosterloh @StephenCurry30 Putting together an all star lineup 😉"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "like",
+        "sentiment_score": 0.75,
+        "topic": "AI Credits and Whisk Expansion",
+        "reason_for_engagement": "The tweet provides exciting news about the expansion of a service (Whisk) and the utility of AI credits, which can be seen as valuable information by the audience.",
+        "engagement_score": 0.82,
+        "keywords": [
+            "AI credits",
+            "Whisk",
+            "expansion",
+            "global",
+            "technology"
+        ],
+        "target_audience": "Technology enthusiasts, users of AI services, potential users of Whisk",
+        "tweet": "AI credits can also be used in Whisk, which is expanding to 70+ countries - more details on it all here: https://t.co/xVlfsC7zgP"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "like",
+        "sentiment_score": 0.95,
+        "topic": "AI for filmmakers",
+        "reason_for_engagement": "Celebrating a milestone and announcing a new subscriber benefit.",
+        "engagement_score": 0.88,
+        "keywords": [
+            "FlowbyGoogle",
+            "AI",
+            "filmmakers",
+            "milestone",
+            "Ultra Subscribers",
+            "AI credits",
+            "creativity"
+        ],
+        "target_audience": "Filmmakers and content creators using Flow by Google",
+        "tweet": "100M videos created in @FlowbyGoogle - our AI for filmmakers - since May! \n\nHuge milestone, and now Ultra Subscribers get 2X the AI credits to keep the creativity flowing - https://t.co/EqAEJURSfg https://t.co/lcVJJkb67s"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "like",
+        "sentiment_score": 0.9,
+        "topic": "Humor/Laughter",
+        "reason_for_engagement": "The emoji indicates laughter or amusement, which often elicits positive engagement like likes.",
+        "engagement_score": 0.85,
+        "keywords": [
+            "laughter",
+            "amusement",
+            "funny",
+            "emoji"
+        ],
+        "target_audience": "General audience familiar with social media conventions",
+        "tweet": "@levie @collision 😂"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "like",
+        "sentiment_score": 0.85,
+        "topic": "Investment in Oklahoma Communities",
+        "reason_for_engagement": "The tweet highlights positive impacts of data center investments on local schools and businesses, and announces further significant investment. This would likely resonate positively with local residents, businesses, and stakeholders interested in economic development.",
+        "engagement_score": 0.92,
+        "keywords": [
+            "Oklahoma",
+            "Pryor",
+            "Stillwater",
+            "data center",
+            "investment",
+            "schools",
+            "businesses",
+            "economic development"
+        ],
+        "target_audience": "Residents and businesses of Oklahoma, stakeholders interested in economic development and technology infrastructure.",
+        "tweet": "I had the chance to visit Pryor, OK, a few years back to see how our data center investments were benefiting local schools and businesses. Proud to invest another $9B over two years in Oklahoma, including in Pryor + a new facility in Stillwater, communities that are vital engines"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "like",
+        "sentiment_score": 0.95,
+        "topic": "Google Calendar feature update",
+        "reason_for_engagement": "The user is expressing gratitude for a new feature being released based on their suggestion.",
+        "engagement_score": 0.88,
+        "keywords": [
+            "Google Calendar",
+            "feature",
+            "live",
+            "suggestion",
+            "web"
+        ],
+        "target_audience": "Google Calendar users",
+        "tweet": "@collision This feature is now live for everyone on Google Calendar on the web - thanks for the suggestion!"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "retweet",
+        "sentiment_score": 0.9,
+        "topic": "AI advancements",
+        "reason_for_engagement": "The tweet highlights significant achievements in AI development, particularly the release of Genie 3 and other advancements, which is likely to generate excitement and recognition within the AI community.",
+        "engagement_score": 0.95,
+        "keywords": [
+            "AI",
+            "Genie 3",
+            "world simulator",
+            "advancements",
+            "relentless"
+        ],
+        "target_audience": "AI researchers and enthusiasts",
+        "tweet": "RT @demishassabis: One word: relentless. just in the past two weeks, we’ve shipped:\n\n🌐 Genie 3 - the most advanced world simulator ever\n🤔 G…"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "like",
+        "sentiment_score": 0.8,
+        "topic": "New Feature Launch",
+        "reason_for_engagement": "The tweet announces a new Guided Learning mode in the Gemini app, which is likely to be well-received by users seeking educational tools.",
+        "engagement_score": 0.65,
+        "keywords": [
+            "Gemini app",
+            "Guided Learning",
+            "new feature",
+            "student offer"
+        ],
+        "target_audience": "Students and users interested in learning tools",
+        "tweet": "Plus, we’re launching a new Guided Learning mode in the @Geminiapp.  Get all the details here: https://t.co/Eg54d84frF\n\nAccess the student offer here: https://t.co/kBMn2SGeyY"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "like",
+        "sentiment_score": 0.95,
+        "topic": "AI tools for education",
+        "reason_for_engagement": "The user is excited about the announcement of free AI tools and funding for education, indicating a positive reception.",
+        "engagement_score": 0.88,
+        "keywords": [
+            "AI tools",
+            "free",
+            "college students",
+            "education",
+            "funding",
+            "career training"
+        ],
+        "target_audience": "College students, educators, researchers",
+        "tweet": "Excited to make our best AI tools free for college students in the US + other select countries for a year - and to provide $1B in funding for education + research, including free AI and career training for every college student in America. https://t.co/THiMOrwT1m"
+    },
+    {
+        "sentiment_type": "excited",
+        "engagement_type": "retweet",
+        "sentiment_score": 0.8,
+        "topic": "AI World Simulation",
+        "reason_for_engagement": "The tweet is exciting because it announces the release of Genie 3, a powerful AI that can generate interactive world simulations from text prompts.",
+        "engagement_score": 0.95,
+        "keywords": [
+            "Genie 3",
+            "world simulation",
+            "AI",
+            "real-time interaction",
+            "text prompt"
+        ],
+        "target_audience": "AI enthusiasts, researchers, gamers",
+        "tweet": "RT @demishassabis: Genie 3 is here - it can generate an entire world simulation that you can interact with in real-time, just from a text p…"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "like",
+        "sentiment_score": 0.95,
+        "topic": "Product Launch",
+        "reason_for_engagement": "The user is expressing strong positive sentiment towards 'Genie 3' with the fire emoji, indicating excitement and approval. The high engagement metrics suggest widespread interest and positive reception.",
+        "engagement_score": 0.85,
+        "keywords": [
+            "Genie 3",
+            "new product",
+            "tech",
+            "launch",
+            "excitement",
+            "positive review"
+        ],
+        "target_audience": "Tech enthusiasts, early adopters, general consumers interested in new gadgets",
+        "tweet": "Genie 3 is 🔥 https://t.co/to5UCOTVGM"
+    },
+    {
+        "sentiment_type": "neutral",
+        "engagement_type": "like",
+        "sentiment_score": 0.1,
+        "topic": "tweet details",
+        "reason_for_engagement": "The user is asking for keywords and sentiment analysis score of the tweet.",
+        "engagement_score": 0.7,
+        "keywords": [
+            "details",
+            "tweet",
+            "public reception",
+            "keywords",
+            "sentiment analysis"
+        ],
+        "target_audience": "general audience",
+        "tweet": "More details: https://t.co/RRFtTKiM3f"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "like",
+        "sentiment_score": 0.92,
+        "topic": "AI and Mathematics",
+        "reason_for_engagement": "The tweet announces an advanced AI feature, 'Deep Think', which has achieved significant recognition (gold-medal status at IMO) and is now available to Ultra subscribers. This innovation is relevant for complex scientific literature and coding problems, making it appealing to a technically inclined audience.",
+        "engagement_score": 0.95,
+        "keywords": [
+            "Deep Think",
+            "IMO",
+            "Ultra subscribers",
+            "Geminiapp",
+            "AI",
+            "mathematics",
+            "scientific literature",
+            "coding problem"
+        ],
+        "target_audience": "AI enthusiasts, Gemini app users, mathematicians, scientists, programmers, and tech-savvy individuals interested in advanced tools for complex problem-solving.",
+        "tweet": "We’re bringing a version of Deep Think that achieved gold-medal status at IMO to Ultra subscribers in the @Geminiapp (+ the official version is now in the hands of mathematicians). \n\nToggle it on when reasoning through complex scientific literature, tackling a coding problem that https://t.co/OyFSGsQSgJ"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "like",
+        "sentiment_score": 0.9,
+        "topic": "Gratitude/Appreciation",
+        "reason_for_engagement": "The prayer emoji is a symbol of gratitude and appreciation.",
+        "engagement_score": 0.85,
+        "keywords": [
+            "gratitude",
+            "appreciation",
+            "blessing",
+            "thank you"
+        ],
+        "target_audience": "General Twitter users interested in Elon Musk's updates or public persona.",
+        "tweet": "@elonmusk 🙏"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "like",
+        "sentiment_score": 0.85,
+        "topic": "Artificial General Intelligence (AGI) progress and future outlook",
+        "engagement_score": 0.92,
+        "keywords": [
+            "AGI",
+            "future",
+            "progress",
+            "technology",
+            "innovation",
+            "beneficial"
+        ],
+        "target_audience": "Tech enthusiasts, AI researchers, general public interested in future technology",
+        "tweet": "@theinformation Excited for everything that’s coming into view for the next decade, especially the progress towards AGI - and we’re going to work hard to make sure it’s beneficial for everyone. Onwards!"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "like",
+        "sentiment_score": 0.8,
+        "topic": "business growth",
+        "reason_for_engagement": "The tweet highlights positive aspects of business, such as revenue growth from valuable services, which resonates well with the audience.",
+        "engagement_score": 0.7,
+        "keywords": [
+            "revenue growth",
+            "valuable services",
+            "customers",
+            "partners"
+        ],
+        "target_audience": "business professionals",
+        "tweet": "@theinformation And of course there’s the revenue growth from providing highly valuable services to our customers + partners. https://t.co/AvwCX4ZaX9"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "like",
+        "sentiment_score": 0.8,
+        "topic": "AI development and strategy",
+        "reason_for_engagement": "The tweet highlights a decade of strategic AI development, suggesting a strong foundation and future potential, which resonates positively with the audience.",
+        "engagement_score": 0.85,
+        "keywords": [
+            "AI",
+            "development",
+            "strategy",
+            "technology",
+            "innovation",
+            "future"
+        ],
+        "target_audience": "Tech enthusiasts, AI professionals, investors",
+        "tweet": "For the last 10 years, we’ve deliberately and meticulously built every layer of the AI stack, which has positioned us so well today.  (h/t @TheInformation) https://t.co/6IYXwM2MWU"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "like",
+        "sentiment_score": 0.85,
+        "topic": "Search evolution and AI integration",
+        "reason_for_engagement": "The tweet highlights significant advancements in search technology, particularly the integration of AI, which is likely to be well-received by users interested in technology and innovation.",
+        "engagement_score": 0.78,
+        "keywords": [
+            "Search",
+            "AI",
+            "Circle to Search",
+            "AI Overviews",
+            "AI Mode",
+            "technology",
+            "innovation"
+        ],
+        "target_audience": "Tech enthusiasts, users of search engines, AI researchers",
+        "tweet": "Then there’s the remarkable evolution in Search. We’ve created entirely new ways to search like Lens + Circle to Search, and we keep incorporating our most advanced AI models. Now AI Overviews and AI Mode are reimagining the types of queries people can ask and we can answer. The https://t.co/L0zM9yXB54"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "like",
+        "sentiment_score": 0.9,
+        "topic": "Alphabet earnings call and 10-year anniversary",
+        "reason_for_engagement": "The user is sharing positive news about Alphabet's performance and reflecting on its growth.",
+        "engagement_score": 0.8,
+        "keywords": [
+            "Alphabet",
+            "earnings call",
+            "growth",
+            "Cloud",
+            "YouTube",
+            "Play",
+            "Subscriptions",
+            "anniversary"
+        ],
+        "target_audience": "Investors, tech enthusiasts, Alphabet employees",
+        "tweet": "Just got off the earnings call - great quarter and it was our (and my) 40th call as Alphabet. \n\nAugust will mark 10 years since we announced Alphabet. Been thinking about the incredible growth in our new businesses since then - Cloud, YouTube, Play, Subscriptions etc. To give a"
+    },
+    {
+        "sentiment_type": "neutral",
+        "engagement_type": "retweet",
+        "sentiment_score": 0.1,
+        "topic": "Sundar Pichai earnings call",
+        "reason_for_engagement": "The tweet is a retweet of a statement by Sundar Pichai regarding growth in usage, likely shared for informational purposes or to highlight the company's performance.",
+        "engagement_score": 0.7,
+        "keywords": [
+            "Sundar Pichai",
+            "earnings call",
+            "usage growth",
+            "I/O",
+            "Google"
+        ],
+        "target_audience": "Investors, tech enthusiasts, Google followers",
+        "tweet": "RT @AndrewCurran_: Sundar Pichai on the earnings call: \n- 'The growth in usage has been incredible. At I/O in May we announced that we proc…"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "like",
+        "sentiment_score": 0.85,
+        "topic": "Company Earnings",
+        "reason_for_engagement": "The tweet expresses gratitude and shares positive results from a quarterly earnings call.",
+        "engagement_score": 0.5,
+        "keywords": [
+            "earnings",
+            "quarter",
+            "employees",
+            "gratitude",
+            "success"
+        ],
+        "target_audience": "Investors, employees, and general public interested in company performance.",
+        "tweet": "4/ Great quarter, thanks to our employees around the world. \n\nRead a full transcript of my remarks from today’s earnings call: https://t.co/ncm6ESulac"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "like",
+        "sentiment_score": 0.85,
+        "topic": "Google AI product launches",
+        "reason_for_engagement": "The user is likely impressed by the rapid pace of AI product releases and advancements from Google.",
+        "engagement_score": 0.75,
+        "keywords": [
+            "Gemini",
+            "AI",
+            "Deep Search",
+            "Google Photos",
+            "YouTube Shorts",
+            "product launch",
+            "innovation"
+        ],
+        "target_audience": "Tech enthusiasts, AI researchers, Google product users",
+        "tweet": "3/ And we continue to ship faster than ever: \n\nGemini 2.5 and Deep Search in AI Mode last week\n\nGemini 2.5 Flash-Lite went into GA yesterday \n\nStarting today, photo to video is coming to Google Photos and YouTube Shorts\n\nWe achieved gold-medal level performance in the"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "like",
+        "sentiment_score": 0.95,
+        "topic": "AI Growth",
+        "reason_for_engagement": "The user is impressed by the significant growth in AI usage and processing power mentioned in the tweet.",
+        "engagement_score": 0.78,
+        "keywords": [
+            "AI",
+            "growth",
+            "tokens",
+            "AI Overviews",
+            "Search",
+            "products",
+            "platforms"
+        ],
+        "target_audience": "Tech Enthusiasts and Investors",
+        "tweet": "2/ Strong growth in AI usage across our products and platforms: \n\nWe’re processing 980 trillion+ monthly tokens across our products and APIs (up from 480T at I/O in May)\n\nAI Overviews in Search now has 2B+ monthly users across 200 countries/territories and 40 languages\n\n450M"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "like",
+        "sentiment_score": 0.95,
+        "topic": "Company Performance and AI Leadership",
+        "reason_for_engagement": "The tweet announces strong Q2 growth and highlights the company's leadership in AI, which resonates positively with stakeholders.",
+        "engagement_score": 0.88,
+        "keywords": [
+            "Q2",
+            "growth",
+            "AI",
+            "Search",
+            "YouTube",
+            "Cloud",
+            "revenue"
+        ],
+        "target_audience": "Investors, employees, tech enthusiasts",
+        "tweet": "1/ Q2 was a standout quarter with robust growth across the company. As we showed at I/O, we’re leading at the frontier of AI and shipping at an incredible pace. \n\nSearch and YouTube saw strong revenue growth.\n\nAnd Cloud had another quarter of strong growth in revenues +"
+    },
+    {
+        "sentiment_type": "neutral",
+        "engagement_type": "like",
+        "sentiment_score": 0.1,
+        "topic": "Google Photos and YouTube Shorts features",
+        "reason_for_engagement": "The tweet provides links to more information about Google Photos and YouTube Shorts features.",
+        "engagement_score": 7.1,
+        "keywords": [
+            "Google Photos",
+            "YouTube Shorts",
+            "features",
+            "availability"
+        ],
+        "target_audience": "Users interested in Google Photos and YouTube Shorts",
+        "tweet": "More on Google Photos features + availability here: https://t.co/4TjCSXGuWV\nMore on YouTube Shorts features here: https://t.co/iAMVqp28Wc"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "like",
+        "sentiment_score": 0.85,
+        "topic": "Gemini App Features",
+        "reason_for_engagement": "Users are excited about the new video creation feature in the Gemini app and its expansion to YouTube Shorts and Google Photos, with anticipation for future remix capabilities.",
+        "engagement_score": 0.92,
+        "keywords": [
+            "Gemini app",
+            "video creation",
+            "AI features",
+            "YouTube Shorts",
+            "Google Photos",
+            "Remix",
+            "generative AI"
+        ],
+        "target_audience": "Tech enthusiasts, social media users, Gemini app users, content creators",
+        "tweet": "So many of you are loving turning your photos into short videos in the @Geminiapp and the Gemini API. Next up, we’ll be rolling this feature out to @YouTube Shorts and @GooglePhotos. And soon, Remix your Google Photos into comics, sketches + 3D animations. https://t.co/ct8AYvJpA7"
+    },
+    {
+        "sentiment_type": "neutral",
+        "engagement_type": "like",
+        "sentiment_score": 0.1,
+        "topic": "News Article Link",
+        "reason_for_engagement": "The tweet primarily serves to share a link to more details, and the public reception (likes, retweets, replies, impressions) indicates a neutral interest in the content provided by the link.",
+        "engagement_score": 0.3,
+        "keywords": [
+            "details",
+            "link",
+            "news",
+            "article"
+        ],
+        "target_audience": "General Public",
+        "tweet": "More details: https://t.co/rFLS6e1VJN"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "like",
+        "sentiment_score": 0.85,
+        "topic": "Gemini 2.5 Flash-Lite GA release",
+        "reason_for_engagement": "The tweet announces the general availability (GA) of Gemini 2.5 Flash-Lite, highlighting its speed and cost-efficiency, which are attractive features for users and developers.",
+        "engagement_score": 0.88,
+        "keywords": [
+            "Gemini 2.5 Flash-Lite",
+            "GA",
+            "fastest model",
+            "cost-efficient",
+            "Google AI Studio",
+            "Vertex AI"
+        ],
+        "target_audience": "Developers, AI enthusiasts, businesses looking for AI solutions",
+        "tweet": "Gemini 2.5 Flash-Lite is now GA — it’s our fastest (400 tokens/second), most cost-efficient  ($0.10 in, $0.40 out) 2.5 model yet. Look for it in Google AI Studio + Vertex AI. 🔦😉 https://t.co/JbgHCD9Ylc"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "like",
+        "sentiment_score": 0.8,
+        "topic": "Acknowledgement",
+        "reason_for_engagement": "The tweet expresses gratitude, which is a positive interaction.",
+        "engagement_score": 0.9,
+        "keywords": [
+            "thanks",
+            "elonmusk",
+            "google",
+            "deepmind"
+        ],
+        "target_audience": "General audience interested in technology and business.",
+        "tweet": "@elonmusk @GoogleDeepMind Thanks!"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "retweet",
+        "sentiment_score": 0.8,
+        "topic": "Google IO",
+        "reason_for_engagement": "The tweet highlights a significant advancement in AI technology announced at Google IO, which is likely to be well-received by the tech community.",
+        "engagement_score": 0.9,
+        "keywords": [
+            "Gemini",
+            "Deep Think",
+            "Google IO",
+            "AI",
+            "parallel inference"
+        ],
+        "target_audience": "Tech enthusiasts, AI researchers, Google followers",
+        "tweet": "RT @koraykv: Advanced version of Gemini Deep Think (announced at #GoogleIO) using parallel inference time computation achieved gold-medal p…"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "like",
+        "sentiment_score": 0.9,
+        "topic": "AI and Machine Learning",
+        "reason_for_engagement": "The tweet expresses admiration and excitement for Google DeepMind's progress in mathematical reasoning.",
+        "engagement_score": 0.8,
+        "keywords": [
+            "Google DeepMind",
+            "mathematical reasoning",
+            "AI progress",
+            "machine learning",
+            "artificial intelligence"
+        ],
+        "target_audience": "Tech enthusiasts, AI researchers, people interested in Google's advancements",
+        "tweet": "From silver to gold in just a year - the rate of progress in mathematical reasoning is just astounding! Congrats to the @GoogleDeepMind team 🎉 https://t.co/fAqQ3w3D6q"
+    },
+    {
+        "sentiment_type": "neutral",
+        "engagement_type": "like",
+        "sentiment_score": 0.1,
+        "topic": "Link sharing",
+        "reason_for_engagement": "The tweet is a simple informational post with a link to more details. The engagement is likely due to the user's interest in the content provided by the link.",
+        "engagement_score": 0.4,
+        "keywords": [
+            "details",
+            "link",
+            "information"
+        ],
+        "target_audience": "General audience interested in the linked content",
+        "tweet": "Get more details here: https://t.co/NZXcjVHWbd"
+    },
+    {
+        "sentiment_type": "excited",
+        "engagement_type": "like",
+        "sentiment_score": 0.9,
+        "topic": "Gemini API and Veo 3",
+        "reason_for_engagement": "The tweet announces the availability of Veo 3 in the Gemini API, sparking excitement among developers and users for new creative possibilities.",
+        "engagement_score": 0.95,
+        "keywords": [
+            "Gemini API",
+            "Veo 3",
+            "developers",
+            "text to video",
+            "image to video",
+            "AI",
+            "creative tools"
+        ],
+        "target_audience": "Developers, AI enthusiasts, users interested in creative AI tools",
+        "tweet": "Developers can now build with Veo 3 🎬 in the Gemini API. It’s live in paid preview, starting with text to video (image to video coming soon). So many fun Veo trends coming from @Geminiapp users already, can't wait to see what devs come up with!"
+    },
+    {
+        "sentiment_type": "neutral",
+        "engagement_type": "like",
+        "sentiment_score": 0.2,
+        "topic": "product features and availability",
+        "reason_for_engagement": "The user is likely sharing a link to provide more information about a product or service.",
+        "engagement_score": 0.5,
+        "keywords": [
+            "features",
+            "availability",
+            "details",
+            "link"
+        ],
+        "target_audience": "potential customers or interested individuals",
+        "tweet": "More details on the features + availability here: https://t.co/EnHBL0CrXi"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "like",
+        "sentiment_score": 0.85,
+        "topic": "AI in Search",
+        "reason_for_engagement": "Users are excited about new advanced AI features in Google Search, particularly Gemini 2.5 Pro and Deep Search, which promise to enhance complex queries and research capabilities. The addition of AI-powered calling is also a significant point of interest.",
+        "engagement_score": 0.92,
+        "keywords": [
+            "AI",
+            "Search",
+            "Gemini 2.5 Pro",
+            "Deep Search",
+            "Google AI",
+            "AI Mode",
+            "AI-powered calling",
+            "complex questions",
+            "research"
+        ],
+        "target_audience": "Google AI Pro/Ultra subscribers, tech enthusiasts, users interested in advanced search functionalities",
+        "tweet": "New advanced AI features coming to Search:\n\nGemini 2.5 Pro and Deep Search are rolling out in AI Mode to help with more complex questions and research - available now to Google AI Pro/Ultra subscribers. Plus, a new agentic capability directly in Search: AI-powered calling to"
+    },
+    {
+        "sentiment_type": "positive",
+        "engagement_type": "retweet",
+        "sentiment_score": 0.8,
+        "topic": "ChromeOS development",
+        "reason_for_engagement": "The user is retweeting to amplify the announcement about ChromeOS development, indicating a positive reception and interest in the topic.",
+        "engagement_score": 0.9,
+        "keywords": [
+            "ChromeOS",
+            "development",
+            "announcement",
+            "blog post",
+            "2024"
+        ],
+        "target_audience": "Developers and users interested in ChromeOS",
+        "tweet": "RT @ssamat: Great to see so much interest in this topic! To reiterate what we announced in our 2024 blog post: we're building the ChromeOS…"
+    },
+    {
+        "sentiment_type": "neutral",
+        "engagement_type": "like",
+        "sentiment_score": 0.1,
+        "topic": "Security",
+        "reason_for_engagement": "User is sharing information about their company's security work.",
+        "engagement_score": 0.0076,
+        "keywords": [
+            "Big Sleep",
+            "security",
+            "latest security work"
+        ],
+        "target_audience": "General public",
+        "tweet": "More details on Big Sleep and our latest security work: https://t.co/agY9AOkyRe"
+    }
+]
